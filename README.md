@@ -25,7 +25,7 @@ The video lives as a GitHub **Release asset** (2 GiB per-file limit) instead of 
 | 5.08–7.50 | THE ALL NEW FOLD 08 FOLDING DOOR | 全新 FOLD 08 折叠玻璃门 |
 | 8.08–9.96 | PANELS FOLD FLAT | 面板折叠齐平 |
 | 10.83–12.63 | FLUSH TRACK, NO STEP | 轨道齐平，无台阶 |
-| 12.92–15.00 | ALL SIX PANELS, ONE HAND | 六扇，单手全开 |
+| 12.92–15.00 | ALL FOUR PANELS, ONE HAND | 四扇，单手全开 |
 | 16.33–18.54 | RAIN OUTSIDE / DRY INSIDE | 室外下雨 / 室内干爽 |
 | 22.00–24.50 | HIDDEN HINGE | 隐藏式铰链 |
 | 25.00–33.33 | AUTOMATIC LOCK | 自动锁闭 |

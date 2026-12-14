@@ -1,5 +1,5 @@
 # STILLFORM FOLD 08 · 折叠墙之家 · 52.5 s
-A 52.5-second architectural ad for **STILLFORM FOLD 08**, a six-panel folding glass wall in deep bronze anodised aluminium. The product is invented; the house and the door come from one reference photo. A couple arrives at a concrete house in the hills at dusk, the wall folds away, and the room becomes the terrace. Chinese copy is burned in; the brand and the product name stay Latin.
+A 52.5-second architectural ad for **STILLFORM FOLD 08**, a six-panel folding glass door in deep bronze anodised aluminium. The product is invented; the house and the door come from one reference photo. A couple arrives at a concrete house in the hills at dusk, the door folds away, and the room becomes the terrace. Chinese copy is burned in; the brand and the product name stay Latin.
 
 **▶ Watch online: https://quant202602.github.io/stillform-fold-08-52s/**
 
@@ -22,7 +22,7 @@ The video lives as a GitHub **Release asset** (2 GiB per-file limit) instead of 
 |---|---|---|
 | 0.58–2.33 | ROOM TO OPEN | 为开放而生 |
 | 2.33–4.96 | STILLFORM PRESENTS | STILLFORM 出品 |
-| 5.08–7.50 | THE ALL NEW FOLD 08 FOLDING WALL | 全新 FOLD 08 折叠玻璃墙 |
+| 5.08–7.50 | THE ALL NEW FOLD 08 FOLDING DOOR | 全新 FOLD 08 折叠玻璃门 |
 | 8.08–9.96 | PANELS FOLD FLAT | 面板折叠齐平 |
 | 10.83–12.63 | FLUSH TRACK, NO STEP | 轨道齐平，无台阶 |
 | 12.92–15.00 | SIX METRES, ONE HAND | 六米，单手完成 |
@@ -42,7 +42,7 @@ Every scene line is 20 px caps at 0.845 of the frame height, one line, no URL; H
 |---|---|---|
 | 0–2.3 | aerial road in dry hills, rain, one car coming | 56 |
 | 2.3–3.3 | the car stops; the two get out | 24 |
-| 3.3–7.5 | the walk to the open wall | 100 |
+| 3.3–7.5 | the walk to the open door | 100 |
 | 7.5–10.8 | the door alone: six panels in two folds | 78 |
 | 10.8–13.8 | three macros: stile, frame edge, glass edge | 72 |
 | 13.8–15.0 | her hand on the reclined pull | 30 |
@@ -55,10 +55,10 @@ Every scene line is 20 px caps at 0.845 of the frame height, one line, no URL; H
 | 39.2–40.7 | the ridge in cold weather | 36 |
 | 40.7–42.2 | the sun in heat haze | 36 |
 | 42.2–46.2 | close two-shot at the open door, no caption | 96 |
-| 46.2–52.5 | the open folding wall, the pair seen from behind, the house at dusk | 152 |
+| 46.2–52.5 | the open folding door, the pair seen from behind, the house at dusk | 152 |
 
 ## Production
-* **One house, one door.** The canon is a single photo of the house and the folding wall; every plate is graded and composed against it. Same six panels, same deep bronze frame, same slim pull, in every shot.
+* **One house, one door.** The canon is a single photo of the house and the folding door; every plate is graded and composed against it. Same six panels, same deep bronze frame, same slim pull, in every shot.
 * **Stills.** FLUX.2 klein 4B in ComfyUI on a GTX 1080 (8 GB), 20 steps, about 11 minutes a plate. The ending plate started from the film's own 0:20 dusk frame as a guide, so the house, pool and hills match the film.
 * **Motion.** LTX 2B 0.9.8 for the inserts (glass, hardware, empty rooms — no faces). MiniMax H3 for the takes with people. The ending is a 107-frame H3 take off that plate, retimed 1.42× with `minterpolate` to 152 frames; the two only turn their heads, so the retime does not read as slow motion.
 * **Captions.** Drawn once as transparent PNGs with Pillow — Latin in DejaVuSans ExtraLight, hanzi in Noto Sans CJK SC, on one baseline — then laid on by ffmpeg. The video models never see text, so it cannot smear or invent it.

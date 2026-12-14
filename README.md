@@ -1,4 +1,4 @@
-# STILLFORM FOLD 08 · 折叠墙之家 · 52.5 s
+# STILLFORM FOLD 08 · 折叠门之家 · 52.5 s
 A 52.5-second architectural ad for **STILLFORM FOLD 08**, a six-panel folding glass door in deep bronze anodised aluminium. The product is invented; the house and the door come from one reference photo. A couple arrives at a concrete house in the hills at dusk, the door folds away, and the room becomes the terrace. Chinese copy is burned in; the brand and the product name stay Latin.
 
 **▶ Watch online: https://quant202602.github.io/stillform-fold-08-52s/**

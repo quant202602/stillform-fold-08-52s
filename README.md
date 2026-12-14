@@ -22,7 +22,7 @@ The video lives as a GitHub **Release asset** (2 GiB per-file limit) instead of 
 |---|---|---|
 | 0.58–2.33 | ROOM TO OPEN | 为开放而生 |
 | 2.33–4.96 | STILLFORM PRESENTS | STILLFORM 出品 |
-| 5.08–7.50 | FOLD 08 | FOLD 08 |
+| 5.08–7.50 | THE ALL NEW FOLD 08 FOLDING WALL | 全新 FOLD 08 折叠玻璃墙 |
 | 8.08–9.96 | PANELS FOLD FLAT | 面板折叠齐平 |
 | 10.83–12.63 | FLUSH TRACK, NO STEP | 轨道齐平，无台阶 |
 | 12.92–15.00 | SIX METRES, ONE HAND | 六米，单手完成 |
